@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+}
+
+body {
+
+
+    background-image:
+        url('img/background2.jpg');
+
+    background-size: cover;
+    /* Faz a imagem cobrir toda a tela */
+    background-position: center;
+    /* Centraliza a imagem */
+    background-repeat: no-repeat;
+    /* Evita que a imagem se repita em blocos */
+    background-attachment: fixed;
+    /* Mantém o fundo parado ao rolar a página */
+}
+
+.personagem {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nome {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    bottom: 480px;
+    font-size: 380px;
+    color: #c51162;
+}
+
+.textos {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.titulo {
+    font-size: 60px;
+    color: rgb(255, 255, 255);
+    line-height: 1;
+}
+
+.selecionar {
+    font-size: 22px;
+    color: rgb(251, 255, 0);
+    white-space: nowrap;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+}
+
+.status-foto {
+    max-width: 320px;
+    min-height: 18px;
+    margin-top: 8px;
+    color: #fff;
+    font: 14px "Segoe UI", sans-serif;
+}
+
+.imagens {
+    position: absolute;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    display: flex;
+    width: max-content;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.imagens .imagem {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    object-position: center top;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.imagens .imagem:hover,
+.imagens .imagem:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.imagens .foto {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    background: #ae00ff7f;
+    cursor: pointer;
+    font: 30px "Segoe UI Emoji", sans-serif;
+}
+
+.imagens .foto:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.imagens .foto.is-processing {
+    opacity: 0.55;
+    cursor: progress;
+}
+
+.credito {
+    position: fixed;
+    right: 12px;
+    bottom: 8px;
+    color: #fff;
+    font: 12px "Segoe UI", sans-serif;
+}
+
+.credito a {
+    color: #fff;
+}
+
+.imagens button {
+    position: absolute;
+    left: calc(100% + 12px);
+    top: 50%;
+    transform: translateY(-50%);
+    -webkit-appearance: none;
+    appearance: none;
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #ae00ff7f !important;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    line-height: 1;
+    font-family: "Segoe UI Emoji", sans-serif;
+    font-size: 30px;
+    cursor: pointer;
+}
