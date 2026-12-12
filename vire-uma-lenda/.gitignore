@@ -1,0 +1,9 @@
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ambiente
+.env
+node_modules/
