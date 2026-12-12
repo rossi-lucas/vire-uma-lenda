@@ -60,4 +60,4 @@ O código é distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 ## Autor
 
-**Lucas Rossi** · [github.com/rossi-lucas](https://github.com/rossi-lucas)
+**Lucas Rossi Pereira** · [github.com/rossi-lucas](https://github.com/rossi-lucas)
